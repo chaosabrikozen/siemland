@@ -6,6 +6,8 @@
 <title>SIEMland | SIEM review and AI-enhanced SIEM</title>
 <meta name="description" content="Independent SIEM and SOC specialist. A fixed-price SIEM review, and AI-enhanced SIEM on your own Microsoft Sentinel and Defender.">
 <link rel="canonical" href="https://siemland.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -46,6 +48,8 @@ body {
 
 header.hero { padding: 4rem 0 3rem; }
 .brand { font-weight: 700; font-size: 1.125rem; margin: 0 0 2.5rem; }
+.brand { display: flex; align-items: center; gap: .6rem; }
+.brand svg { width: 2.2rem; height: 1.25rem; flex: none; }
 h1 {
   font-size: clamp(2.1rem, 6vw, 3.1rem);
   line-height: 1.1;
@@ -164,7 +168,7 @@ footer p { margin: 0; max-width: 38rem; }
 
 <header class="hero">
   <div class="wrap">
-    <p class="brand">SIEMland</p>
+    <p class="brand"><svg viewBox="26 86 248 140" aria-hidden="true"><path d="M36 162H104M196 162H264" fill="none" stroke="var(--noise)" stroke-width="20" stroke-linecap="round"/><path d="M104 162L124 162L142 96L162 216L178 140L188 162L196 162" fill="none" stroke="var(--signal)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>SIEMland</p>
     <h1>Make your SIEM catch what matters.</h1>
     <p class="lede">Independent SIEM and SOC specialist.</p>
     <div class="logs" aria-hidden="true"><div class="logtable"><p class="logname">Firewall</p><table><thead><tr><th>TIME (UTC)</th><th>SRC IP</th><th>SRC GEO</th><th>DST IP</th><th>DST GEO</th><th>PORT</th><th>ACTION</th></tr></thead><tbody><tr><td>08:41:02</td><td>10.20.4.17</td><td>GB</td><td>172.16.40.10</td><td>US</td><td>443</td><td>allow</td></tr><tr><td>08:41:05</td><td>172.16.8.42</td><td>ES</td><td>10.60.3.80</td><td>DE</td><td>443</td><td>allow</td></tr><tr><td>08:41:08</td><td>192.168.30.15</td><td>BR</td><td>10.10.0.22</td><td>GB</td><td>22</td><td>deny</td></tr></tbody></table></div><div class="logtable"><p class="logname">SigninLogs</p><table><thead><tr><th>TIME (UTC)</th><th>USER</th><th>SRC IP</th><th>SRC GEO</th><th>RESULT</th></tr></thead><tbody><tr><td>08:41:07</td><td>j.ross</td><td>10.20.4.17</td><td>London, GB</td><td>success</td></tr><tr class="hit"><td>08:41:11</td><td>ai-agent-007</td><td>10.50.1.9</td><td>Frankfurt, DE</td><td>failure</td></tr><tr><td>08:41:16</td><td>j.ross</td><td>10.80.2.201</td><td>Singapore, SG</td><td>success</td></tr></tbody></table></div><div class="logtable"><p class="logname">DeviceProcessEvents</p><table><thead><tr><th>TIME (UTC)</th><th>HOST</th><th>USER</th><th>PROCESS</th><th>PARENT</th></tr></thead><tbody><tr><td>08:41:10</td><td>FIN-LT-087</td><td>a.moreno</td><td>outlook.exe</td><td>explorer.exe</td></tr><tr><td>08:41:14</td><td>FIN-LT-112</td><td>d.chen</td><td>teams.exe</td><td>explorer.exe</td></tr><tr><td>08:41:19</td><td>FIN-LT-112</td><td>d.chen</td><td>excel.exe</td><td>outlook.exe</td></tr></tbody></table></div></div>
